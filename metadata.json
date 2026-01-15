@@ -1,0 +1,7 @@
+{
+  "name": "Aiko - Anime Virtual Assistant",
+  "description": "A friendly, Hinglish-speaking anime virtual assistant powered by Gemini. Features real-time voice synthesis and emotion-aware animations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
